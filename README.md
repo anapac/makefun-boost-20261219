@@ -13,6 +13,7 @@ own words and submitted the moment it goes live.
 ## Posts
 
 - https://x.com/leo_thoomaz/status/2134109836745011315
+- https://x.com/leo_thoomaz/status/2134125370412773691
 
 ## Run
 
